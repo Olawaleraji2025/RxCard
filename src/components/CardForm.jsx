@@ -40,14 +40,14 @@ export default function CardForm({ card, saving, onCancel, onSave }) {
     <Panel className="p-4">
       <form onSubmit={handleSubmit} className="space-y-4">
         <div>
-          <label htmlFor="medication-name" className="mb-1 block text-sm font-medium text-ink">
-            Medication name
+          <label htmlFor="chemical-composition" className="mb-1 block text-sm font-medium text-ink">
+            Chemical composition 
           </label>
           <input
-            id="medication-name"
-            name="name"
-            value={form.name}
-            onChange={(event) => handleChange('name', event.target.value)}
+            id="chemical-composition"
+            name="chemical_composition"
+            value={form.chemical_composition}
+            onChange={(event) => handleChange('chemical_composition', event.target.value)}
             required
             className="w-full rounded-xl border border-line bg-bg px-3 py-2 text-ink placeholder:text-muted focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30"
             placeholder="Abidec drops"

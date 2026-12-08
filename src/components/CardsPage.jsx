@@ -131,7 +131,8 @@ export default function CardsPage({ cards, saving, onSave, onDelete, deletingId 
                         <div className="mt-1 space-y-1">
                           {renderTextLines(card.chemical_composition)}
                         </div>
-                        {/* <p className="mt-1 text-sm text-muted">{filled} of 7 fields filled</p> */}
+                        <p className="mt-1 text-sm text-muted italic font-semibold">{card.used}</p>
+                        <p className="mt-1 text-sm text-muted">{card.identification}</p>
                       </div>
                       {weak ? (
                         <span className="rounded-full bg-warn/10 px-2 py-1 text-xs font-medium text-warn">needs work</span>
